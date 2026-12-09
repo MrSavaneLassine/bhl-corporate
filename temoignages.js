@@ -16,7 +16,7 @@
 window.TEMOIGNAGES = [
   // Exemple à décommenter puis remplacer par un vrai témoignage :
   // { filiale: "education", nom: "Prénom N.", contexte: "Accompagné(e) par RESAM", texte: "Votre citation ici.", image: "temoignages/capture-01.jpg", alt: "Message de remerciement" },
-     { filiale: "BHL Education", nom: "Khalil CONDE", contexte: "Accompagné par RESAM", image: "temoignages/temoignage_Khalil_Conde.jpeg", alt: "Message de remerciement" },
-     { filiale: "BHL Education", nom: "Youssef MASSAN", contexte: "Accompagné par RESAM", image: "temoignages/temoignage_Youssef_Massan.jpeg", alt: "Message de remerciement" },
+     { filiale: "education", nom: "Khalil CONDE", contexte: "Accompagné par RESAM", image: "temoignages/temoignage_Khalil_Conde.jpeg", alt: "Message de remerciement" },
+     { filiale: "education", nom: "Youssef MASSAN", contexte: "Accompagné par RESAM", image: "temoignages/temoignage_Youssef_Massan.jpeg", alt: "Message de remerciement" },
 
 ];
