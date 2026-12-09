@@ -18,5 +18,7 @@ window.TEMOIGNAGES = [
   // { filiale: "education", nom: "Prénom N.", contexte: "Accompagné(e) par RESAM", texte: "Votre citation ici.", image: "temoignages/capture-01.jpg", alt: "Message de remerciement" },
      { filiale: "education", nom: "Khalil CONDE", contexte: "Accompagné par RESAM", image: "temoignages/temoignage_Khalil_Conde.jpeg", alt: "Message de remerciement" },
      { filiale: "education", nom: "Youssef MASSAN", contexte: "Accompagné par RESAM", image: "temoignages/temoignage_Youssef_Massan.jpeg", alt: "Message de remerciement" },
+     { filiale: "education", nom: "Noha MAGHFOUL", contexte: "Accompagné par RESAM", image: "temoignages/temoignage_Noha_Maghfoul.jpeg", alt: "Message de remerciement" },
+     { filiale: "education", nom: "Ridwane", contexte: "Accompagné par RESAM", image: "temoignages/temoignage_Ridwane.jpeg", alt: "Message de remerciement" },
 
 ];
